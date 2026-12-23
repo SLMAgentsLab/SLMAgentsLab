@@ -4,7 +4,7 @@
   <p><strong>27 Autonomous Local AI Agents Running 100% Offline on Everyday Laptop &amp; Server CPUs (0 GPU · $0 API Cost)</strong></p>
   <p>
     <a href="https://github.com/SLMAgentsLab/SLMAgents"><img src="https://img.shields.io/github/stars/SLMAgentsLab/SLMAgents?style=flat-square&label=Star%20SLMAgents&color=f59e0b" alt="GitHub Stars" /></a>
-    <a href="https://www.slmagents.ai/#ecosystem-spotlight"><img src="https://img.shields.io/endpoint?style=flat-square&cacheSeconds=300&url=https%3A%2F%2Fraw.githubusercontent.com%2FSLMAgentsLab%2FSLMAgents%2Ftraffic-data%2Fbadge_downloads.json" alt="Downloads" /></a>
+    <!-- Hidden temporarily: <a href="https://www.slmagents.ai/#ecosystem-spotlight"><img src="https://img.shields.io/endpoint?style=flat-square&cacheSeconds=300&url=https%3A%2F%2Fraw.githubusercontent.com%2FSLMAgentsLab%2FSLMAgents%2Ftraffic-data%2Fbadge_downloads.json" alt="Downloads" /></a> -->
     <a href="https://www.slmagents.ai"><img src="https://img.shields.io/badge/Website-slmagents.ai-2563eb?style=flat-square" alt="Website" /></a>
     <a href="https://huggingface.co/slmagents"><img src="https://img.shields.io/badge/Hugging%20Face-slmagents-059669?style=flat-square" alt="Hugging Face" /></a>
   </p>
